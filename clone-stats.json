@@ -55,11 +55,19 @@
     {
       "count": 1,
       "date": "2026-11-26"
+    },
+    {
+      "count": 0,
+      "date": "2026-11-27"
+    },
+    {
+      "count": 28,
+      "date": "2026-11-28"
     }
   ],
   "repository": "pterchan/ForkGet",
   "schema_version": 1,
-  "through": "2026-11-26",
-  "total_clones": 362,
+  "through": "2026-11-28",
+  "total_clones": 390,
   "tracking_since": "2026-11-13"
 }
